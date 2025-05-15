@@ -30,6 +30,33 @@ Coming soon:
 
 # `deploy`
 
+The new deploy function assumes you have a previously pulled project nicely expanded into your filesystem.
+
+You can rename steps and paths in the workflow.yaml file and changes will be synced to the app. This is not well tested but seems to work. Do not expect good errors if you refactor wrongly. Better support is coming.
+
+Deploy the currently expanded project:
+```
+pnpm openfn deploy --beta
+```
+
+Deploy a project from a different folder
+```
+openfn deploy --beta --path path/to/project
+```
+
+Note that you can only deploy to a project that you've previously pulled from.
+
+Coming soon:
+- Deploy a new project
+- Control which project is deployed, and where, by name
+- Better error handling and prompting
+
 # `execute`
 
 You can run a workflow in a new project folder (anything with an openfn.yaml)
+
+From a folder with `openfn.yaml` file:
+
+```
+openfn my-workflow
+```
