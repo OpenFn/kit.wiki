@@ -6,4 +6,6 @@ Pass `--beta` into pull or deploy commands to access the next-generation sync co
 
 # `pull`
 
+pnpm openfn pull --beta e16c5f09-f0cb-4ba7-a4c2-73fcb2f29d00 --env staging --path tmp/proje
+cts
 # `deploy`
