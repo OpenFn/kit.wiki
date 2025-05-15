@@ -1,0 +1,9 @@
+Docs for the new pull/deploy commands
+
+Pass `--beta` into pull or deploy commands to access the next-generation sync commands.
+
+**! IMPORTANT ! The beta API is in early stages, is likely to change, and may destroy your local or remote projects. DO NOT USE IN PRODUCTION ENVIRONMENTS**
+
+# `pull`
+
+# `deploy`
