@@ -14,7 +14,7 @@ Note some important things:
 - An `openfn.yaml` file will be created automatically on pull
 - When you pull a project, **all existing files related to that workflow will be removed**. You will be warned about this. This will improve.
 - If you want to pull into a different folder other than the one you're one, pass `--path path/to/folder`
-- 
+
 
 Pull a project by id into the current working dir
 ```
