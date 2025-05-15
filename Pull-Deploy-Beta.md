@@ -6,6 +6,30 @@ Pass `--beta` into pull or deploy commands to access the next-generation sync co
 
 # `pull`
 
-pnpm openfn pull --beta e16c5f09-f0cb-4ba7-a4c2-73fcb2f29d00 --env staging --path tmp/proje
-cts
+The new pull command is designed to always auto-expand a project to the filesystem. So you'll see a `workflow.yaml` for each workflow and a `expression.js` for each step. The `execute` command is compatible with the new workflow.yaml.
+
+Note some important things:
+- `pull` expects you to pull into a "repo" which may have mulitple projects (and non project stuff) inside
+- A repo is marked and configured with an `openfn.yaml` file
+- An `openfn.yaml` file will be created automatically on pull
+- When you pull a project, **all existing files related to that workflow will be removed**. You will be warned about this. This will improve.
+- If you want to pull into a different folder other than the one you're one, pass `--path path/to/folder`
+- 
+
+Pull a project by id into the current working dir
+```
+pnpm openfn pull --beta e16c5f09-f0cb-4ba7-a4c2-73fcb2f29d00 --env staging --path tmp/projects
+```
+
+Coming soon:
+- configure json or yaml preferences
+- configure which folders your workflows live in
+- smarter, safer file rewriting
+- rename a local workflow or step
+- Pull a project by local name, not by id (ie, `openfn pull main`)
+
 # `deploy`
+
+# `execute`
+
+You can run a workflow in a new project folder (anything with an openfn.yaml)
