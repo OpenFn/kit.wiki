@@ -55,8 +55,14 @@ Coming soon:
 
 You can run a workflow in a new project folder (anything with an openfn.yaml)
 
-From a folder with `openfn.yaml` file:
+From a folder with `openfn.yaml` file, just pass the workflow id
 
 ```
 openfn my-workflow
+```
+
+If you want to run a workflow from an openfn.yaml at another path, just pass the path as the first positional argument:
+
+```
+openfn path/to/folder my-workflow
 ```
