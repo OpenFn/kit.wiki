@@ -18,7 +18,17 @@ Note some important things:
 
 Pull a project by id into the current working dir
 ```
-pnpm openfn pull --beta e16c5f09-f0cb-4ba7-a4c2-73fcb2f29d00 --env staging --path tmp/projects
+pnpm openfn pull --beta e16c5f09-f0cb-4ba7-a4c2-73fcb2f29d00
+```
+
+Pull a project by id into a custom dir
+```
+pnpm openfn pull --beta e16c5f09-f0cb-4ba7-a4c2-73fcb2f29d00 --path tmp/projects
+```
+
+Set the lightning endpoint and API key (from an env var). OPENFN_ENDPOINT and OPENFN_API_KEY are still used by default
+```
+openfn pull --beta --endpoint https://app.staging.openfn.org --api-key $OPENFN_STAGING_PAT 
 ```
 
 Coming soon:
@@ -37,6 +47,11 @@ You can rename steps and paths in the workflow.yaml file and changes will be syn
 Deploy the currently expanded project:
 ```
 pnpm openfn deploy --beta
+```
+
+Deploy to a particular server:
+```
+openfn deploy --beta --endpoint https://app.staging.openfn.org --api-key $OPENFN_STAGING_PAT 
 ```
 
 Deploy a project from a different folder
