@@ -1,4 +1,3 @@
-```
 Algorithm to merge one workflow (the source) into another (the target)
 
 Eg, when merging `staging` into `main`, `staging` is the source and `main` is the `target`
@@ -64,4 +63,3 @@ REPLACE_NODE(source, target):
   - apply the UUID from the target node into the new node
   - (copy other properties from the target, maybe some options? Maybe the credential?)
   - Remove the source and target node form both pools
-```
